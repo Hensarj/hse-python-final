@@ -1,0 +1,8 @@
+{
+  "source": "https://raw.githubusercontent.com/FrankHassanabad/suricata-sample-data/2d94c5d73f0d7b652b2adc13b81806048d08ba18/samples/wrccdc-2018/alerts-only.json",
+  "commit": "2d94c5d73f0d7b652b2adc13b81806048d08ba18",
+  "license": "MIT, Copyright (c) 2018 Frank Hassanabad",
+  "transform": "Field allowlist projection, original values preserved; array to JSON Lines; omitted payload/http/smtp/email/other nested metadata",
+  "records": 207,
+  "representativeness": "one selected alert per signature; not complete traffic, not own capture"
+}

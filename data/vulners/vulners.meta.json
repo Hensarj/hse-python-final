@@ -1,0 +1,15 @@
+{
+  "status": "ok",
+  "mode": "live_api",
+  "endpoint": "https://vulners.com/api/v4/search/references",
+  "params": {
+    "id": "CVE-2021-44228",
+    "size": 100,
+    "skip": 0,
+    "fields": "[\"id\", \"type\", \"title\", \"cvss\", \"cvss3\", \"cvelist\", \"published\"]"
+  },
+  "retrieved_at": "2026-12-05T16:25:46.149553+00:00",
+  "http_status": 200,
+  "content_type": "application/json",
+  "sha256": "8f2707256251344f989a57a24cf41be8f0002eca52364c6a8791c1e61e6b3ae6"
+}
