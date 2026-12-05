@@ -79,12 +79,3 @@ JSON/JSONL и HTTP-ответ читаются целиком; это небол
 ## Live-режим (для offline-проверки не нужен)
 
 Без `--replay` программа выполняет один GET `/api/v4/search/references`, сохраняет raw/meta в `<output>/cache`. Необязательный ключ берётся только из `VULNERS_API_KEY`, не из файла или аргумента. Не помещайте ключ в код/репозиторий. Пример после безопасной настройки окружения: `python3 monitor.py --output results-live`. Live-запуск предыдущей редакции проверен с личным ключом: HTTP 200, код завершения 0. После исправления обработки входных данных эта редакция проверена в offline-режиме; новый API-запрос не выполнялся. Ключ в комплект не входит. Редиректы, proxy/netrc среды и автоматический fallback отключены; таймауты соединения/чтения — 5/30 секунд, без повторов. HTTP/HTML/JSON ошибки не подменяются успешными тестовыми ответами.
-
-## Файлы и происхождение
-
-- `monitor.py`, `requirements.txt`, `tests/` — программа, зависимости и автономные тесты.
-- `data/wrccdc-safe.eve.jsonl`, `data/wrccdc-safe.provenance.json`, `data/LICENSE` — неизменённая безопасная проекция исторических EVE, происхождение и MIT notice.
-- `data/vulners/vulners.json`, `vulners.meta.json` — неизменённые байты настоящего requests capture: metadata фиксирует HTTP 200 и время `2026-12-05T16:25:46.149553+00:00`.
-- `output-replay/report.json`, `output-replay/severity.png` — заново полученный offline-результат этой программы; это не старый live-отчёт.
-
-Документация: [Suricata EVE](https://docs.suricata.io/en/suricata-8.0.8/output/eve/eve-json-format.html), [Vulners references](https://docs.vulners.com/docs/api/search/#page-through-all-references), [CVSS 3.1](https://www.first.org/cvss/v3.1/specification-document).
