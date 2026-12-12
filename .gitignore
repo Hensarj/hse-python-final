@@ -3,3 +3,9 @@ __pycache__/
 .env
 .venv/
 output/cache/
+config.json
+config.local.json
+.env.*
+!.env.example
+*.log
+.pytest_cache/

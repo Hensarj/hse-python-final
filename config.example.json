@@ -1,0 +1,10 @@
+{
+  "replay": "data/vulners",
+  "eve": "data/wrccdc-safe.eve.jsonl",
+  "eve_provenance": "data/wrccdc-safe.provenance.json",
+  "enrichment": "data/cve-enrichment/records.json",
+  "output": "output",
+  "cvss_min": 7,
+  "suricata_severities": [1, 2],
+  "api_key": ""
+}
